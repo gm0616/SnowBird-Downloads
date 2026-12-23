@@ -13,7 +13,7 @@ shasum -a 256 "$HOME/Downloads/SnowBird-2.0.1-Universal.zip"
 将输出的前 64 位和[仓库记录](../downloads/SHA256SUMS)逐字比较。2.0.1 通用版的预期值如下。
 
 ```text
-f7d456a4469aaac0cdd79f761f1d47191a623299ab8ad7448f4fc93053144241
+d5b883ee47b3e625ebb75942d6eb97b94dd9fc2de4203fd9e769da87dd4e5cf7
 ```
 
 结果不同时请停止安装。校验值用于确认文件与仓库记录一致。临时签名可用于检查完整性，不能用来验证开发者身份。

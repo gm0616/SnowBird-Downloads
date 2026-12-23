@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="downloads/SnowBird-2.0.1-Universal.zip?raw=true">Download SnowBird 2.0.1 for Mac · 5.56 MiB</a></strong>
+  <strong><a href="downloads/SnowBird-2.0.1-Universal.zip?raw=true">Download SnowBird 2.0.1 for Mac · 5.50 MiB</a></strong>
   · <a href="assets/preview.gif">17-second demo</a>
   · <a href="README.md">简体中文</a>
 </p>
@@ -28,7 +28,7 @@ SnowBird is a native macOS menu bar companion. A little long-tailed tit follows 
 | ![Typing on a little laptop](assets/type.gif) | ![Preening](assets/preen.gif) | ![Sleeping in an eggshell](assets/sleep.gif) |
 | Round glasses and a laptop | Time to preen | A starry blanket |
 
-A short flick puts SnowBird on skis for about half a second after you stop. Move slowly for tiny footsteps.
+A short flick puts SnowBird on skis for about half a second after you stop. The wings stay steady for balance. Move slowly for tiny footsteps.
 
 The bird flutters after about 3 seconds, preens at 7 seconds, yawns at 15 seconds and settles into an eggshell at 18 seconds. Between 10 pm and 6 am local time it puts on a nightcap before falling asleep. Moving, clicking or scrolling wakes it. Typing also wakes it and restarts the idle timer when typing reactions are on.
 

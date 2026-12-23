@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="downloads/SnowBird-2.0.1-Universal.zip?raw=true">下载 雪团 2.0.1 · Mac 通用版 · 5.56 MiB</a></strong>
+  <strong><a href="downloads/SnowBird-2.0.1-Universal.zip?raw=true">下载 雪团 2.0.1 · Mac 通用版 · 5.50 MiB</a></strong>
  　·　<a href="#快速安装">快速安装</a>
  　·　<a href="assets/preview.gif">17 秒完整演示</a>
  　·　<a href="README.en.md">English</a>
@@ -36,7 +36,7 @@
 | ![戴上眼镜敲小电脑](assets/type.gif) | ![扭头梳理羽毛](assets/preen.gif) | ![窝在蓝色斑点蛋壳里打盹](assets/sleep.gif) |
 | 戴上眼镜，打开电脑 | 整理翅膀，飘下一根羽毛 | 窝进蛋壳，盖着星星毯吹泡泡 |
 
-轻快地划一下鼠标或触控板，雪团就会踩上滑雪板，身后带起一串雪花。停下后，滑雪动作还会持续约半秒。慢慢移动时则会交替抬脚。
+轻快地划一下鼠标或触控板，雪团就会踩上滑雪板，微张双翼保持平衡，身后带起一串雪花。停下后，滑雪动作还会持续约半秒。慢慢移动时则会交替抬脚。
 
 动图由应用的绘图程序放大生成。想看完整的待机过程，让鼠标和键盘一起歇一会儿。
 
@@ -68,7 +68,7 @@
 ```text
 请在这台 Mac 上安装雪团 2.0.1。先用 sw_vers 和 uname -m 检查系统和架构。
 核对 ~/Downloads/SnowBird-2.0.1-Universal.zip 的 SHA-256，应为
-f7d456a4469aaac0cdd79f761f1d47191a623299ab8ad7448f4fc93053144241
+d5b883ee47b3e625ebb75942d6eb97b94dd9fc2de4203fd9e769da87dd4e5cf7
 不一致时停止。解压到临时目录，检查安装脚本、应用标识 local.min.SnowBird、
 codesign --verify --strict --all-architectures 和可执行文件架构。
 保留已有的同名不同应用。用 /bin/bash 运行解压后的“安装雪团.command”。
