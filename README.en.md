@@ -69,9 +69,9 @@ To uninstall, disable launch at login, quit the app and move `~/Applications/雪
 
 SnowBird runs locally without network requests. Mouse interaction requires no extra Input Monitoring permission. Optional typing reactions use the system key activity count. Version 2.0.1 does not check individual keys, read typed text or store keystrokes.
 
-## Previous version
+## Previous versions
 
-[Download SnowBird 1.3](downloads/SnowBird-1.3-Universal.zip?raw=true) · [Checksums for both versions](downloads/SHA256SUMS)
+[Download SnowBird 2.0](downloads/SnowBird-2.0-Universal.zip?raw=true) · [Download SnowBird 1.3](downloads/SnowBird-1.3-Universal.zip?raw=true) · [Checksums for all versions](downloads/SHA256SUMS)
 
 ## Support and sharing
 

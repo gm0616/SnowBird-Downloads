@@ -58,4 +58,4 @@ d5b883ee47b3e625ebb75942d6eb97b94dd9fc2de4203fd9e769da87dd4e5cf7
 
 ## 卸载或回退
 
-先取消「登录时启动」，然后退出雪团。把当前应用移到废纸篓。如需回退，将之前备份的应用移回原目录并打开，按需恢复登录启动。原系统指针无需调整。也可以重新下载 [1.3 通用版](../downloads/SnowBird-1.3-Universal.zip?raw=true)，对照 [SHA256SUMS](../downloads/SHA256SUMS) 中 1.3 对应的校验值。
+先取消「登录时启动」，然后退出雪团。把当前应用移到废纸篓。如需回退，将之前备份的应用移回原目录并打开，按需恢复登录启动。原系统指针无需调整。也可以重新下载 [2.0 通用版](../downloads/SnowBird-2.0-Universal.zip?raw=true) 或 [1.3 通用版](../downloads/SnowBird-1.3-Universal.zip?raw=true)，对照 [SHA256SUMS](../downloads/SHA256SUMS) 中所选版本对应的校验值。
