@@ -2,15 +2,15 @@
   <img src="assets/cover.png" width="100%" alt="SnowBird, a long-tailed tit following the Mac pointer">
 </p>
 
-<h1 align="center">SnowBird · 雪团</h1>
+<h1 align="center">SnowBird 2.0 · Aurora Diary</h1>
 
 <p align="center">
-  <img src="assets/platform.svg" width="476" alt="Version 1.3 · macOS 13+ · arm64 and x86_64 · Objective-C">
+  <img src="assets/platform.svg" width="476" alt="Version 2.0 · macOS 13+ · arm64 and x86_64 · Objective-C">
 </p>
 
 <p align="center">
-  <strong><a href="downloads/SnowBird-1.3-Universal.zip?raw=true">Download for Mac</a></strong>
-  · <a href="assets/preview.gif">13-second demo</a>
+  <strong><a href="downloads/SnowBird-2.0-Universal.zip?raw=true">Download SnowBird 2.0 for Mac · 5.58 MiB</a></strong>
+  · <a href="assets/preview.gif">17-second demo</a>
   · <a href="README.md">简体中文</a>
 </p>
 
@@ -20,26 +20,26 @@ SnowBird is a native macOS menu bar companion. A little long-tailed tit follows 
 
 | Move the pointer | Press and release | Scroll |
 | :---: | :---: | :---: |
-| ![Alternating steps](assets/walk.gif) | ![A hop with snowflakes](assets/jump.gif) | ![Looking up and down](assets/scroll.gif) |
-| Tiny footsteps | A jump in the snow | A curious glance |
+| ![Alternating steps](assets/walk.gif) | ![A hop with snowflakes](assets/jump.gif) | ![Snowflakes orbiting the bird](assets/scroll.gif) |
+| Walk or skate | A snowy takeoff and landing | Swirling snowflakes |
 
-| Type | Pause for 5 seconds | Pause for 15 seconds |
+| Type | Pause for 7 seconds | Pause for 18 seconds |
 | :---: | :---: | :---: |
-| ![Swaying](assets/type.gif) | ![Preening](assets/preen.gif) | ![Sleeping in an eggshell](assets/sleep.gif) |
-| A little sway | Time to preen | An eggshell nap |
+| ![Typing on a little laptop](assets/type.gif) | ![Preening](assets/preen.gif) | ![Sleeping in an eggshell](assets/sleep.gif) |
+| Round glasses and a laptop | Time to preen | A starry blanket |
 
-The bird flutters about 1.5 seconds after the pointer stops, preens at 5 seconds and stretches around 12 seconds. Typing does not reset the idle timer. Move, click or scroll to wake it.
+The bird flutters after about 3 seconds, preens at 7 seconds, yawns at 15 seconds and settles into an eggshell at 18 seconds. Between 10 pm and 6 am local time it puts on a nightcap before falling asleep. Moving, clicking or scrolling wakes it. Typing also wakes it and restarts the idle timer when typing reactions are on.
 
 ## Install
 
 Requires **macOS 13 or later**. The universal build contains arm64 and x86_64. Tested on an M1 Pro running macOS 26.3 with two displays. M4 and Intel hardware have not been tested directly.
 
-1. Download the [universal ZIP](downloads/SnowBird-1.3-Universal.zip?raw=true) and compare the result of the command below with [SHA256SUMS](downloads/SHA256SUMS). Quit and back up any older version first.
+1. Download the [universal ZIP](downloads/SnowBird-2.0-Universal.zip?raw=true) and compare the result of the command below with [SHA256SUMS](downloads/SHA256SUMS). To upgrade, quit the old version and move its app out of ~/Applications for backup. The installer will stop if it finds a different app with the same name.
 2. Unzip and double-click **安装雪团.command** to install in `~/Applications`, start SnowBird and request launch at login. For manual setup, drag **雪团.app** into that folder and open it.
-3. Click the bird in the menu bar and select **演示全部动作（13 秒）** to see the demo.
+3. Click the snowflake in the menu bar and select **极光日记 · 17 秒演示** to see the demo.
 
 ```bash
-shasum -a 256 "$HOME/Downloads/SnowBird-1.3-Universal.zip"
+shasum -a 256 "$HOME/Downloads/SnowBird-2.0-Universal.zip"
 ```
 
 > [!IMPORTANT]
@@ -65,7 +65,11 @@ To uninstall, disable launch at login, quit the app and move `~/Applications/雪
 
 ## Privacy
 
-SnowBird runs locally without network requests. Mouse interaction requires no extra Input Monitoring permission. Optional typing reactions use the system key activity count. With existing permission, the app can also check the state of Return and Delete. It does not read typed text or store keystrokes.
+SnowBird runs locally without network requests. Mouse interaction requires no extra Input Monitoring permission. Optional typing reactions use the system key activity count. Version 2.0 does not check individual keys, read typed text or store keystrokes.
+
+## Previous version
+
+[Download SnowBird 1.3](downloads/SnowBird-1.3-Universal.zip?raw=true) · [Checksums for both versions](downloads/SHA256SUMS)
 
 ## Support and sharing
 
