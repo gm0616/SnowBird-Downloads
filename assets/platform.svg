@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="476" height="26" viewBox="0 0 476 26">
-  <title>SnowBird 2.0 · macOS 13+ · arm64 and x86_64 · Objective-C</title>
+  <title>SnowBird 2.0.1 · macOS 13+ · arm64 and x86_64 · Objective-C</title>
   <g fill="#35505b">
     <rect width="102" height="26" rx="7"/>
     <rect x="110" width="107" height="26" rx="7"/>
@@ -8,7 +8,7 @@
   </g>
   <path fill="#347281" d="M63 0h32q7 0 7 7v12q0 7-7 7H63ZM174 0h36q7 0 7 7v12q0 7-7 7h-36Z"/>
   <g fill="white" font-family="Verdana, sans-serif" font-weight="600" font-size="12" text-anchor="middle">
-    <text x="31" y="17">version</text><text x="82" y="17">2.0</text>
+    <text x="31" y="17">version</text><text x="82" y="17">2.0.1</text>
     <text x="142" y="17">macOS</text><text x="195" y="17">13+</text>
     <text x="292" y="17">arm64 · x86_64</text><text x="422" y="17">Objective-C</text>
   </g>

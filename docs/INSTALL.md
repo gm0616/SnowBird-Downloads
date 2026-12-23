@@ -1,19 +1,19 @@
 # 安装与故障排查
 
-[返回首页](../README.md) · [下载 2.0 通用版](../downloads/SnowBird-2.0-Universal.zip?raw=true) · [纯文本教程](../安装教程.txt)
+[返回首页](../README.md) · [下载 2.0.1 通用版](../downloads/SnowBird-2.0.1-Universal.zip?raw=true) · [纯文本教程](../安装教程.txt)
 
 ## 校验下载
 
 从 GitHub 下载 ZIP 后，在终端中执行以下命令。若文件不在「下载」目录，请换成实际路径。
 
 ```bash
-shasum -a 256 "$HOME/Downloads/SnowBird-2.0-Universal.zip"
+shasum -a 256 "$HOME/Downloads/SnowBird-2.0.1-Universal.zip"
 ```
 
-将输出的前 64 位和[仓库记录](../downloads/SHA256SUMS)逐字比较。2.0 通用版的预期值如下。
+将输出的前 64 位和[仓库记录](../downloads/SHA256SUMS)逐字比较。2.0.1 通用版的预期值如下。
 
 ```text
-fb556f95aef0443dbad34b51b63da1505d63a2295e08e056ab8bce6849d5c36c
+d5b883ee47b3e625ebb75942d6eb97b94dd9fc2de4203fd9e769da87dd4e5cf7
 ```
 
 结果不同时请停止安装。校验值用于确认文件与仓库记录一致。临时签名可用于检查完整性，不能用来验证开发者身份。
@@ -47,7 +47,7 @@ fb556f95aef0443dbad34b51b63da1505d63a2295e08e056ab8bce6849d5c36c
 
 | 输出 | 含义与处理 |
 | --- | --- |
-| `version=2.0.0` | 当前检查的是雪团 2.0 的应用文件 |
+| `version=2.0.1` | 当前检查的是雪团 2.0.1 的应用文件 |
 | `running=1` | 检测到运行中的实例。为 0 时双击已安装的应用 |
 | `visible=1` | 检测到屏幕上的跟随窗口。为 0 时先检查「暂时隐藏」，再切回普通桌面 |
 | `login=1` | 已启用登录启动 |
@@ -58,4 +58,4 @@ fb556f95aef0443dbad34b51b63da1505d63a2295e08e056ab8bce6849d5c36c
 
 ## 卸载或回退
 
-先取消「登录时启动」，然后退出雪团。把当前应用移到废纸篓。如需回退，将之前备份的应用移回原目录并打开，按需恢复登录启动。原系统指针无需调整。也可以重新下载 [1.3 通用版](../downloads/SnowBird-1.3-Universal.zip?raw=true)，对照 [SHA256SUMS](../downloads/SHA256SUMS) 中 1.3 对应的校验值。
+先取消「登录时启动」，然后退出雪团。把当前应用移到废纸篓。如需回退，将之前备份的应用移回原目录并打开，按需恢复登录启动。原系统指针无需调整。也可以重新下载 [2.0 通用版](../downloads/SnowBird-2.0-Universal.zip?raw=true) 或 [1.3 通用版](../downloads/SnowBird-1.3-Universal.zip?raw=true)，对照 [SHA256SUMS](../downloads/SHA256SUMS) 中所选版本对应的校验值。
