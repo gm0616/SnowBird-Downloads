@@ -3,18 +3,18 @@
   <img src="assets/cover.png" width="100%" alt="雪团 SnowBird，一只跟着 Mac 鼠标跑的北长尾山雀">
 </p>
 
-<h1 align="center">雪团 · SnowBird 2.0 ｜ 极光日记</h1>
+<h1 align="center">雪团 · SnowBird 2.0.1 ｜ 极光日记</h1>
 
 <p align="center">
-  <b>鼠标一快，它就踩着冰鞋追你。你敲键盘，它也戴上眼镜，打开自己的小电脑。</b>
+  <b>鼠标一快，它就踩着雪板追你。你敲键盘，它也戴上眼镜，打开自己的小电脑。</b>
 </p>
 
 <p align="center">
-  <img src="assets/platform.svg" width="476" alt="版本 2.0 · macOS 13+ · Apple 芯片和 Intel · Objective-C">
+  <img src="assets/platform.svg" width="476" alt="版本 2.0.1 · macOS 13+ · Apple 芯片和 Intel · Objective-C">
 </p>
 
 <p align="center">
-  <strong><a href="downloads/SnowBird-2.0-Universal.zip?raw=true">下载 雪团 2.0 · Mac 通用版 · 5.58 MiB</a></strong>
+  <strong><a href="downloads/SnowBird-2.0.1-Universal.zip?raw=true">下载 雪团 2.0.1 · Mac 通用版 · 5.56 MiB</a></strong>
  　·　<a href="#快速安装">快速安装</a>
  　·　<a href="assets/preview.gif">17 秒完整演示</a>
  　·　<a href="README.en.md">English</a>
@@ -29,12 +29,14 @@
 | 移动鼠标 | 按住再松开 | 上下滚动 |
 | :---: | :---: | :---: |
 | ![雪团跟着箭头交替抬脚](assets/walk.gif) | ![先蹲低，再扑翅跳起，脚边扬雪](assets/jump.gif) | ![雪花绕着雪团转](assets/scroll.gif) |
-| 慢慢走，快了就滑行 | 起跳和落地时扬起飞雪 | 滚动方向决定雪花转向 |
+| 慢移抬脚，快移滑雪 | 起跳和落地时扬起飞雪 | 滚动方向决定雪花转向 |
 
 | 敲几下键盘 | 静止约 7 秒 | 静止约 18 秒 |
 | :---: | :---: | :---: |
 | ![戴上眼镜敲小电脑](assets/type.gif) | ![扭头梳理羽毛](assets/preen.gif) | ![窝在蓝色斑点蛋壳里打盹](assets/sleep.gif) |
 | 戴上眼镜，打开电脑 | 整理翅膀，飘下一根羽毛 | 窝进蛋壳，盖着星星毯吹泡泡 |
+
+轻快地划一下鼠标或触控板，雪团就会踩上滑雪板，身后带起一串雪花。停下后，滑雪动作还会持续约半秒。慢慢移动时则会交替抬脚。
 
 动图由应用的绘图程序放大生成。想看完整的待机过程，让鼠标和键盘一起歇一会儿。
 
@@ -50,13 +52,13 @@
 ## 快速安装
 
 > [!IMPORTANT]
-> 雪团 2.0 使用临时签名，尚未经过 Apple 公证。请先确认下载来源并[核对 SHA-256](docs/INSTALL.md#校验下载)。如果系统拦截，请查看[首次打开说明](docs/INSTALL.md#首次打开)，保留系统安全保护。
+> 雪团 2.0.1 使用临时签名，尚未经过 Apple 公证。请先确认下载来源并[核对 SHA-256](docs/INSTALL.md#校验下载)。如果系统拦截，请查看[首次打开说明](docs/INSTALL.md#首次打开)，保留系统安全保护。
 
-1. **下载**　打开 [SnowBird-2.0-Universal.zip](downloads/SnowBird-2.0-Universal.zip?raw=true) 并解压。若看到 GitHub 文件页，点击 **Download raw file**。请下载上面的应用安装包，绿色 **Code → Download ZIP** 会打包整个下载仓库。
+1. **下载**　打开 [SnowBird-2.0.1-Universal.zip](downloads/SnowBird-2.0.1-Universal.zip?raw=true) 并解压。若看到 GitHub 文件页，点击 **Download raw file**。请下载上面的应用安装包，绿色 **Code → Download ZIP** 会打包整个下载仓库。
 2. **安装**　双击解压目录内的「安装雪团.command」。它会校验签名、安装到 `~/Applications/雪团.app`，然后启动并申请登录时自动运行。想自己管理启动项，也可只拖入「雪团.app」再双击。
 3. **试一试**　移动鼠标，无需点击就能看到跟随。点屏幕顶部菜单栏的雪花，选择「极光日记 · 17 秒演示」。
 
-**从 1.3 升级**时，请先在菜单栏退出旧版，把旧的「雪团.app」移到其他文件夹备份，再安装 2.0。安装器遇到不同的同名应用会停止。详见[安装、升级与卸载](docs/INSTALL.md)或下载包中的[纯文本教程](安装教程.txt)。
+**从 1.3 升级**时，请先在菜单栏退出旧版，把旧的「雪团.app」移到其他文件夹备份，再安装 2.0.1。安装器遇到不同的同名应用会停止。详见[安装、升级与卸载](docs/INSTALL.md)或下载包中的[纯文本教程](安装教程.txt)。
 
 <details>
 <summary><b>用另一台 Mac 上的 Codex 安装</b> · 展开复制指令</summary>
@@ -64,9 +66,9 @@
 将安装包放到另一台 Mac 的「下载」目录，再把这段发给 Codex。
 
 ```text
-请在这台 Mac 上安装雪团 2.0。先用 sw_vers 和 uname -m 检查系统和架构。
-核对 ~/Downloads/SnowBird-2.0-Universal.zip 的 SHA-256，应为
-fb556f95aef0443dbad34b51b63da1505d63a2295e08e056ab8bce6849d5c36c
+请在这台 Mac 上安装雪团 2.0.1。先用 sw_vers 和 uname -m 检查系统和架构。
+核对 ~/Downloads/SnowBird-2.0.1-Universal.zip 的 SHA-256，应为
+f7d456a4469aaac0cdd79f761f1d47191a623299ab8ad7448f4fc93053144241
 不一致时停止。解压到临时目录，检查安装脚本、应用标识 local.min.SnowBird、
 codesign --verify --strict --all-architectures 和可执行文件架构。
 保留已有的同名不同应用。用 /bin/bash 运行解压后的“安装雪团.command”。
@@ -104,14 +106,14 @@ codesign --verify --strict --all-architectures 和可执行文件架构。
 
 - **本地运行**。应用不联网，不上传鼠标活动、按键或屏幕内容。
 - **鼠标跟随**。使用系统鼠标位置与事件，不需要额外授予输入监控权限。
-- **打字互动**。2.0 只用系统按键活动总计数判断是否正在打字，不查询具体按键，不读取或保存输入内容。可在菜单栏关闭互动。
+- **打字互动**。2.0.1 只用系统按键活动总计数判断是否正在打字，不查询具体按键，不读取或保存输入内容。可在菜单栏关闭互动。
 
 ## 常见问题
 
 <details>
 <summary><b>只有点击时看见雪团，或切换桌面后找不到它？</b></summary>
 
-确认打开的是 2.0 版，点菜单栏雪花检查是否已隐藏。先在普通桌面移动鼠标，再试「极光日记 · 17 秒演示」。系统安全界面和部分独占全屏应用可能隐藏跟随窗口。还没恢复时，按[状态检查](docs/INSTALL.md#状态检查)核对运行状态。
+确认打开的是 2.0.1 版，点菜单栏雪花检查是否已隐藏。先在普通桌面移动鼠标，再试「极光日记 · 17 秒演示」。系统安全界面和部分独占全屏应用可能隐藏跟随窗口。还没恢复时，按[状态检查](docs/INSTALL.md#状态检查)核对运行状态。
 
 </details>
 
@@ -133,7 +135,7 @@ codesign --verify --strict --all-architectures 和可执行文件架构。
 
 | 版本 | 变化 |
 | --- | --- |
-| **2.0 · 极光日记** | 新增红围巾、雪花发饰、滑行追赶和打字小电脑。调整理毛与入睡时间，加入夜间睡帽与星星毯 |
+| **2.0.1 · 极光日记** | 新增红围巾、雪花发饰、滑雪追赶和打字小电脑。调整理毛与入睡时间，加入夜间睡帽与星星毯 |
 | [1.3 通用版](downloads/SnowBird-1.3-Universal.zip?raw=true) | 重画翅膀。收翅时顺着身体贴向尾部，展开时从肩部向两侧抬起 |
 | 1.2 | 起跳扬雪，睡觉时加入斑点蛋壳、月亮和星星 |
 | 1.1 | 改进无点击跟随、跨屏移动和交替迈步，加入扑翅与理毛 |
