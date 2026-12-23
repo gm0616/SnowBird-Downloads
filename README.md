@@ -26,17 +26,20 @@
 
 ## 动作图鉴
 
-| 移动鼠标 | 按住再松开 | 上下滚动 |
-| :---: | :---: | :---: |
-| <img src="assets/walk.gif" width="360" alt="雪团跟着箭头交替抬脚"> | <img src="assets/jump.gif" width="360" alt="先蹲低，再扑翅跳起，脚边扬雪"> | <img src="assets/scroll.gif" width="360" alt="雪花绕着雪团转"> |
-| 慢移抬脚，快移滑雪 | 起跳和落地时扬起飞雪 | 滚动方向决定雪花转向 |
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="assets/walk.gif"><img src="assets/walk.gif" width="100%" alt="雪团跟着箭头交替抬脚"></a><br><strong>移动 · 走路或滑雪</strong></td>
+    <td width="33%" align="center"><a href="assets/jump.gif"><img src="assets/jump.gif" width="100%" alt="先蹲低，再扑翅跳起，脚边扬雪"></a><br><strong>点击 · 跳起扬雪</strong></td>
+    <td width="33%" align="center"><a href="assets/scroll.gif"><img src="assets/scroll.gif" width="100%" alt="雪花绕着雪团转"></a><br><strong>滚动 · 雪花环绕</strong></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="assets/type.gif"><img src="assets/type.gif" width="100%" alt="戴上眼镜敲小电脑"></a><br><strong>打字 · 戴上眼镜</strong></td>
+    <td width="33%" align="center"><a href="assets/preen.gif"><img src="assets/preening.gif" width="100%" alt="雪团低头整理翅膀，飘下一根羽毛"></a><br><strong>静止 7 秒 · 理毛</strong></td>
+    <td width="33%" align="center"><a href="assets/sleep.gif"><img src="assets/sleep.gif" width="100%" alt="窝在蓝色斑点蛋壳里打盹"></a><br><strong>静止 18 秒 · 入睡</strong></td>
+  </tr>
+</table>
 
-| 敲几下键盘 | 静止约 7 秒 | 静止约 18 秒 |
-| :---: | :---: | :---: |
-| <img src="assets/type.gif" width="360" alt="戴上眼镜敲小电脑"> | <img src="assets/preening.gif" width="360" alt="雪团低头整理翅膀，飘下一根羽毛"> | <img src="assets/sleep.gif" width="360" alt="窝在蓝色斑点蛋壳里打盹"> |
-| 戴上眼镜，打开电脑 | [整理翅膀，飘下一根羽毛](assets/preen.gif) | 窝进蛋壳，盖着星星毯吹泡泡 |
-
-轻快地划一下鼠标或触控板，雪团就会踩上滑雪板，微张双翼保持平衡，身后带起一串雪花。停下后，滑雪动作还会持续约半秒。慢慢移动时则会交替抬脚。
+点击动图可看大图。轻快地划一下鼠标或触控板，雪团就会踩上滑雪板，微张双翼保持平衡，身后带起一串雪花。停下后，滑雪动作还会持续约半秒。慢慢移动时则会交替抬脚。
 
 动图由应用的绘图程序放大生成。想看完整的待机过程，让鼠标和键盘一起歇一会儿。
 
