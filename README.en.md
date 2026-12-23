@@ -20,13 +20,13 @@ SnowBird is a native macOS menu bar companion. A little long-tailed tit follows 
 
 | Move the pointer | Press and release | Scroll |
 | :---: | :---: | :---: |
-| ![Alternating steps](assets/walk.gif) | ![A hop with snowflakes](assets/jump.gif) | ![Snowflakes orbiting the bird](assets/scroll.gif) |
+| <img src="assets/walk.gif" width="360" alt="Alternating steps"> | <img src="assets/jump.gif" width="360" alt="A hop with snowflakes"> | <img src="assets/scroll.gif" width="360" alt="Snowflakes orbiting the bird"> |
 | Walk or ski | A snowy takeoff and landing | Swirling snowflakes |
 
 | Type | Pause for 7 seconds | Pause for 18 seconds |
 | :---: | :---: | :---: |
-| ![Typing on a little laptop](assets/type.gif) | ![Preening](assets/preen.gif) | ![Sleeping in an eggshell](assets/sleep.gif) |
-| Round glasses and a laptop | Time to preen | A starry blanket |
+| <img src="assets/type.gif" width="360" alt="Typing on a little laptop"> | <img src="assets/preening.gif" width="360" alt="SnowBird preens and sheds a feather"> | <img src="assets/sleep.gif" width="360" alt="Sleeping in an eggshell"> |
+| Round glasses and a laptop | [Time to preen](assets/preen.gif) | A starry blanket |
 
 A short flick puts SnowBird on skis for about half a second after you stop. The wings stay steady for balance. Move slowly for tiny footsteps.
 
