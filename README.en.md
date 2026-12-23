@@ -18,17 +18,20 @@ SnowBird is a native macOS menu bar companion. A little long-tailed tit follows 
 
 ## Meet the bird
 
-| Move the pointer | Press and release | Scroll |
-| :---: | :---: | :---: |
-| <img src="assets/walk.gif" width="360" alt="Alternating steps"> | <img src="assets/jump.gif" width="360" alt="A hop with snowflakes"> | <img src="assets/scroll.gif" width="360" alt="Snowflakes orbiting the bird"> |
-| Walk or ski | A snowy takeoff and landing | Swirling snowflakes |
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="assets/walk.gif"><img src="assets/walk.gif" width="100%" alt="Alternating steps"></a><br><strong>Move · Walk or ski</strong></td>
+    <td width="33%" align="center"><a href="assets/jump.gif"><img src="assets/jump.gif" width="100%" alt="A hop with snowflakes"></a><br><strong>Click · Hop</strong></td>
+    <td width="33%" align="center"><a href="assets/scroll.gif"><img src="assets/scroll.gif" width="100%" alt="Snowflakes orbiting the bird"></a><br><strong>Scroll · Snowflakes</strong></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><a href="assets/type.gif"><img src="assets/type.gif" width="100%" alt="Typing on a little laptop"></a><br><strong>Type · Glasses</strong></td>
+    <td width="33%" align="center"><a href="assets/preen.gif"><img src="assets/preening.gif" width="100%" alt="SnowBird preens and sheds a feather"></a><br><strong>Idle 7s · Preen</strong></td>
+    <td width="33%" align="center"><a href="assets/sleep.gif"><img src="assets/sleep.gif" width="100%" alt="Sleeping in an eggshell"></a><br><strong>Idle 18s · Sleep</strong></td>
+  </tr>
+</table>
 
-| Type | Pause for 7 seconds | Pause for 18 seconds |
-| :---: | :---: | :---: |
-| <img src="assets/type.gif" width="360" alt="Typing on a little laptop"> | <img src="assets/preening.gif" width="360" alt="SnowBird preens and sheds a feather"> | <img src="assets/sleep.gif" width="360" alt="Sleeping in an eggshell"> |
-| Round glasses and a laptop | [Time to preen](assets/preen.gif) | A starry blanket |
-
-A short flick puts SnowBird on skis for about half a second after you stop. The wings stay steady for balance. Move slowly for tiny footsteps.
+Select any animation for a larger view. A short flick puts SnowBird on skis for about half a second after you stop. The wings stay steady for balance. Move slowly for tiny footsteps.
 
 The bird flutters after about 3 seconds, preens at 7 seconds, yawns at 15 seconds and settles into an eggshell at 18 seconds. Between 10 pm and 6 am local time it puts on a nightcap before falling asleep. Moving, clicking or scrolling wakes it. Typing also wakes it and restarts the idle timer when typing reactions are on.
 
